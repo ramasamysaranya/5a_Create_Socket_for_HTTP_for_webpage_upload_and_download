@@ -77,6 +77,12 @@ else:
 s.close()
 ```
 ## OUTPUT
+SERVER
+
+<img width="1600" height="203" alt="WhatsApp Image 2026-12-04 at 8 15 22 AM" src="https://github.com/user-attachments/assets/77e1a8e1-2ee0-4807-9f30-f65cf4e4a7b5" />
+CLIENT
+
+<img width="1850" height="385" alt="image" src="https://github.com/user-attachments/assets/7cf24325-a0d4-46eb-95e6-56567ba41887" />
 
 ## Result
 Thus the socket for HTTP for web page upload and download created and Executed
